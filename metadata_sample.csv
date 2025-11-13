@@ -1,0 +1,4 @@
+# run once to create sample
+import pandas as pd
+df = pd.read_csv("metadata.csv", nrows=10000)  # or full path
+df.to_csv("metadata_sample.csv", index=False)
